@@ -12,5 +12,7 @@
 ==> CTO 말씀 외에는 MS를 따르는게? 
 
   
-<괄호 규칙>
-Egyptian X
+<괄호 규칙>  
+type FunctionName(..)
+{
+}
