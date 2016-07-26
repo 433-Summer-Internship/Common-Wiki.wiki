@@ -13,6 +13,6 @@
 
   
 <괄호 규칙>  
-type FunctionName(..)
+type FunctionName(..)  
 {
 }
